@@ -1,0 +1,15 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Agate.Application.Dtos.Campaign
+{
+    public class CampaignStaffDto
+    {
+        public int StaffId { get; set; }
+        public string Name { get; set; }
+        public string GradeName { get; set; }
+    }
+}
